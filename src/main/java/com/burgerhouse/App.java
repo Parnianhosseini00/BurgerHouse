@@ -2,7 +2,6 @@
 package com.burgerhouse;
 
 import java.util.Scanner;
-
 public class App {
 
     public static void main(String[] args) {

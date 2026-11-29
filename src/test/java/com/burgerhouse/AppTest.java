@@ -40,7 +40,8 @@ public class AppTest extends TestCase {
             new Burger("Invalid Burger", -100);
             fail("Negative price should not be accepted!");
         } catch (InvalidMenuItemException e) {
-            assertEquals("Price cannot be negative!", e.getMessage());
+            assertEquals("Price must be greater than zero!", e.getMessage());
+        
         }
     }
 
